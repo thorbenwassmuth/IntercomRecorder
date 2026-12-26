@@ -1,0 +1,40 @@
+Drittanbieter-Komponenten der Kamera-Aufzeichnung
+
+FFmpeg 9.0.2 (ffmpeg.exe)
+Quelle: https://www.gyan.dev/ffmpeg/builds/
+Lizenz: GPLv3. Siehe FFmpeg-GPLv3.txt und FFmpeg-Build-README.txt im Programmordner.
+
+ONNX Runtime 1.23.2 (Microsoft.ML.OnnxRuntime.dll, onnxruntime.dll)
+Quelle: https://github.com/microsoft/onnxruntime
+Lizenz: MIT. Siehe ONNX-Runtime-MIT.txt und ONNX-Runtime-Managed-MIT.txt.
+
+SSD MobileNet V1 12 (ssd_mobilenet_v1_12.onnx)
+Quelle: https://huggingface.co/onnxmodelzoo/ssd_mobilenet_v1_12
+Lizenz: Apache-2.0. Siehe Apache-2.0.txt.
+
+YuNet Gesichtserkennung (face_detection_yunet_2023mar.onnx)
+Quelle: https://huggingface.co/opencv/face_detection_yunet (OpenCV Model Zoo)
+Lizenz: MIT, Copyright (c) 2020 Shiqi Yu. Siehe YuNet-MIT.txt.
+
+SFace Gesichtsmerkmale (face_recognition_sface_2021dec.onnx)
+Quelle: https://huggingface.co/opencv/face_recognition_sface (OpenCV Model Zoo)
+Lizenz: Apache-2.0. Siehe Apache-2.0.txt.
+
+DINOv2 small, quantisiert (dinov2_small_quantized.onnx), für das Aussehen von Fahrzeugen
+Quelle: https://huggingface.co/Xenova/dinov2-small (ONNX-Fassung von https://huggingface.co/facebook/dinov2-small)
+Lizenz: Apache-2.0. Siehe Apache-2.0.txt.
+
+Tesseract / Tesseract .NET und englische Trainingsdaten
+Quellen: https://github.com/charlesw/tesseract
+         https://github.com/tesseract-ocr/tessdata_fast
+Lizenz: Apache-2.0. Siehe Apache-2.0.txt.
+
+Leptonica (x64/leptonica-1.82.0.dll)
+Quelle: https://github.com/DanBloomberg/leptonica
+Lizenz: Leptonica-Lizenz. Siehe Leptonica.txt.
+
+.NET-Bibliotheken (System.Buffers.dll, System.Memory.dll, System.Numerics.Tensors.dll,
+System.Runtime.CompilerServices.Unsafe.dll)
+Quellen: https://github.com/dotnet/corefx
+         https://github.com/dotnet/runtime
+Lizenz: MIT, Copyright (c) .NET Foundation and Contributors. Siehe DotNet-MIT.txt.

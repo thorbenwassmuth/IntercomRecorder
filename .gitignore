@@ -1,0 +1,47 @@
+# Build-Ergebnis
+IntercomRecorder.exe
+*.pdb
+bin/
+obj/
+
+# Zu groß für GitHub (über 100 MiB); wird mit ffmpeg-holen.ps1 geladen
+ffmpeg.exe
+# Doppelt vorhanden: Lizenzen/FFmpeg-GPLv3.txt
+FFmpeg-LICENSE.txt
+
+# Persönliche Daten des Programms (liegen normalerweise in %LOCALAPPDATA%\IntercomRecorder)
+cameras.xml*
+settings.txt
+ansicht.txt
+lebenszeichen.txt
+neustart.txt
+*.log
+*.log.old
+activity/
+activity-images/
+ausschnitte/
+events/
+ftp-outbox/
+identities/
+
+# Aufnahmen und Bilder
+*.mp4
+*.mkv
+*.avi
+*.jpg
+*.part
+*.pending
+
+# Zugangsdaten
+.env
+*.pfx
+*.pem
+*.key
+
+# Windows, Google Drive und Editoren
+desktop.ini
+Thumbs.db
+.vs/
+.vscode/
+.idea/
+.claude/
